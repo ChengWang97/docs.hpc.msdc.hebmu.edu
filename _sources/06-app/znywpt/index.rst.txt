@@ -8,4 +8,5 @@
    :maxdepth: 1
 
 
-   ../studio/paraview
+   ./Cluster/Clusterindex
+   ./Instance/Instanceindex
