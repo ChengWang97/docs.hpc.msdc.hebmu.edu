@@ -7,5 +7,5 @@
 .. toctree::
    :maxdepth: 1
 
-   ./Cluster/Clusterindex
+   ./Cluster/Clusterindex.rst
    ./Instance/Instanceindex

@@ -116,11 +116,31 @@
      - 描述
      - 可用版本
      - 平台
-   * - :doc:`swxxpt/Cluster/alphafold3`
+   * - :doc:`znywpt/Cluster/alphafold3`
      - 用于研究多成分晶体固体的第一原理统计力学软件
      - 1.2.0
      - |cpu|
-  
+   * - :doc:`znywpt/Cluster/ESMFold`
+     - Meta开源蛋白AI预测工具，依托蛋白大语言模型，直接由氨基酸序列预测蛋白三维结构
+     -
+     - |gpu|
+   * - :doc:`znywpt/Cluster/ColabFold`
+     - 基于AlphaFold2的开源工具，简化环境部署，实现蛋白快速高通量结构预测
+     - 1.5.5
+     - |gpu|
+   * - :doc:`znywpt/Cluster/Boltz2bou`
+     - MIT开源AI大分子共折叠模型，预测蛋白、核酸、配体复合物三维结构并评估结合亲和力
+     -
+     - |gpu|
+   * - :doc:`znywpt/Cluster/Rosetta`
+     - 开源蛋白设计与结构模拟套件，支持蛋白折叠、复合物对接、酶设计与突变预测
+     - 3.14
+     - |gpu|
+   * - :doc:`znywpt/Cluster/RosettaFold`
+     - 结合Rosetta能量函数与深度学习的蛋白结构预测工具，兼顾结构预测与蛋白设计能力
+     -
+     - |gpu|
+
 
 **生信计算软件**
 
@@ -134,30 +154,16 @@
      - 描述
      - 可用版本
      - 平台
-   * - :doc:`swxxpt/Cluster/alphafold3`
-     - DeepMind开发的AI大分子复合物结构预测工具，支持蛋白、核酸、小分子配体联合结构预测
-     - 3
-     - |gpu|
    * - :doc:`swxxpt/Cluster/AMBER`
      - 分子动力学模拟软件，用于生物大分子‑小分子体系建模、动力学及结合自由能计算
      - 24
      - |gpu|
-   * - :doc:`swxxpt/Cluster/Boltz2bou`
-     - MIT开源AI大分子共折叠模型，预测蛋白、核酸、配体复合物三维结构并评估结合亲和力
-     -
-     - |gpu|
-   * - :doc:`swxxpt/Cluster/ColabFold`
-     - 基于AlphaFold2的开源工具，简化环境部署，实现蛋白快速高通量结构预测
-     - 1.5.5
-     - |gpu|
+
    * - :doc:`swxxpt/Cluster/CP2K`
      - 开源多尺度原子模拟软件，支持DFT、QM/MM，开展材料、生物分子的结构优化与动力学模拟
      -
      - |gpu|
-   * - :doc:`swxxpt/Cluster/ESMFold`
-     - Meta开源蛋白AI预测工具，依托蛋白大语言模型，直接由氨基酸序列预测蛋白三维结构
-     -
-     - |gpu|
+
    * - :doc:`swxxpt/Cluster/gromacs`
      - 研究生物分子体系的分子动力学程序包，擅长高性能生物大分子分子动力学模拟
      - 2022.1/2024/2025.1
@@ -181,14 +187,6 @@
    * - :doc:`swxxpt/Cluster/QuantumESPRESSO`
      - 开源第一性原理DFT计算套件，用于固体、分子电子结构与从头算动力学模拟
      - 7.4.1
-     - |gpu|
-   * - :doc:`swxxpt/Cluster/Rosetta`
-     - 开源蛋白设计与结构模拟套件，支持蛋白折叠、复合物对接、酶设计与突变预测
-     - 3.14
-     - |gpu|
-   * - :doc:`swxxpt/Cluster/RosettaFold`
-     - 结合Rosetta能量函数与深度学习的蛋白结构预测工具，兼顾结构预测与蛋白设计能力
-     -
      - |gpu|
    * - :doc:`swxxpt/Cluster/VMD`
      - 开源分子可视化与轨迹分析软件，用于分子三维渲染、MD轨迹后处理及体系建模
